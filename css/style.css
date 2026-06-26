@@ -25,7 +25,7 @@ main {
   font-family: outfit, sans-serif;
 }
 
-.img{
+.img {
   position: relative;
   cursor: pointer;
 }
@@ -34,14 +34,12 @@ main {
   object-fit: cover;
   border-radius: 1em;
   display: block;
-
 }
 
 .equilibrium {
   font-size: 1.5em;
   font-weight: 600;
   color: hsl(0, 0%, 100%);
-  
 }
 
 .first-sentence {
@@ -86,19 +84,19 @@ main {
   border-radius: 50%;
   height: 2.3em;
   width: 2.3em;
-
 }
 
-.last-thing span{
-    color: white;
+.last-thing span {
+  color: white;
 }
 
-.equilibrium:hover, span:hover {
-    cursor: pointer;
-    color: hsl(178, 100%, 50%); 
+.equilibrium:hover,
+span:hover {
+  cursor: pointer;
+  color: hsl(178, 100%, 50%);
 }
 
-.img-overlay{
+.img-overlay {
   position: absolute;
   top: 0;
   left: 0;
@@ -108,17 +106,28 @@ main {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color:  hsla(178, 100%, 50%, 0.5) ;
+  background-color: hsla(178, 100%, 50%, 0.5);
   opacity: 0;
   transition: opacity 0.3s ease;
 }
 
 .img:hover .img-overlay {
-    opacity: 1;
+  opacity: 1;
 }
 
-@media (min-width:1024px) {
-   body{
+.attribution {
+  padding: 20px;
+  margin-block-start: 1em;
+  font-size: 20px;
+  text-align: center;
+  color: white;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media (min-width: 1024px) {
+  body {
     padding: 10em 28em;
-   }
+  }
 }
